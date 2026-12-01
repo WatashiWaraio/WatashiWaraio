@@ -78,7 +78,4 @@
         <li>🖥️ Studying Interpreters and Compilers</li>
         <li>🔐 Passionate about Cybersecurity</li>
     </ul>
-    <p style="font-size: 28px;">
-        🌟 Proud student at <a href="https://platzi.com/" target="_blank" style="color: #0077B5; font-weight: bold;">Platzi</a> 🎓
-    </p>
 </div>
